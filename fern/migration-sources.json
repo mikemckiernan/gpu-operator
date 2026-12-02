@@ -1,0 +1,93 @@
+{
+  "source-repository": "https://github.com/NVIDIA/cloud-native-docs",
+  "versions": {
+    "25.10": {
+      "gpu-operator": {
+        "ref": "gpu-operator-v25.10-45",
+        "commit": "17f2f8702221c62b1cd440850e5b086f5dbabb4b"
+      },
+      "openshift": {
+        "ref": "openshift-v25.10-13",
+        "commit": "87ae31f091fb20f662562ed0965cdd05cee94929"
+      },
+      "partner-validated": {
+        "ref": "gpu-operator-v25.10-45",
+        "commit": "17f2f8702221c62b1cd440850e5b086f5dbabb4b"
+      },
+      "edge": {
+        "ref": "gpu-operator-v25.10-45",
+        "commit": "17f2f8702221c62b1cd440850e5b086f5dbabb4b"
+      },
+      "mig": {
+        "ref": "gpu-operator-v25.10-45",
+        "commit": "17f2f8702221c62b1cd440850e5b086f5dbabb4b"
+      }
+    },
+    "26.3": {
+      "gpu-operator": {
+        "ref": "gpu-operator-v26.3-35",
+        "commit": "724a4aec6472105b89348d694a32dea728013547"
+      },
+      "openshift": {
+        "ref": "openshift-v26.3-3",
+        "commit": "ade164c916c064834f4bfe3deb7bf34ea8e0cc7e"
+      },
+      "partner-validated": {
+        "ref": "gpu-operator-v26.3-35",
+        "commit": "724a4aec6472105b89348d694a32dea728013547"
+      },
+      "edge": {
+        "ref": "gpu-operator-v26.3-35",
+        "commit": "724a4aec6472105b89348d694a32dea728013547"
+      },
+      "mig": {
+        "ref": "gpu-operator-v26.3-35",
+        "commit": "724a4aec6472105b89348d694a32dea728013547"
+      }
+    },
+    "26.7": {
+      "gpu-operator": {
+        "ref": "gpu-operator-v26.7-15",
+        "commit": "ff70888d1b92600ff05970bece33d42fb972598f"
+      },
+      "openshift": {
+        "ref": "openshift-v26.7-6",
+        "commit": "3de332fb0fd01ed349c3bcc5201f9ae6eb19d777"
+      },
+      "partner-validated": {
+        "ref": "gpu-operator-v26.7-15",
+        "commit": "ff70888d1b92600ff05970bece33d42fb972598f"
+      },
+      "edge": {
+        "ref": "gpu-operator-v26.7-15",
+        "commit": "ff70888d1b92600ff05970bece33d42fb972598f"
+      },
+      "mig": {
+        "ref": "gpu-operator-v26.7-15",
+        "commit": "ff70888d1b92600ff05970bece33d42fb972598f"
+      }
+    },
+    "dev": {
+      "gpu-operator": {
+        "ref": "HEAD",
+        "commit": "94bba7d9eeb91db8cf709486c75e8165039d531d"
+      },
+      "openshift": {
+        "ref": "HEAD",
+        "commit": "94bba7d9eeb91db8cf709486c75e8165039d531d"
+      },
+      "partner-validated": {
+        "ref": "HEAD",
+        "commit": "94bba7d9eeb91db8cf709486c75e8165039d531d"
+      },
+      "edge": {
+        "ref": "HEAD",
+        "commit": "94bba7d9eeb91db8cf709486c75e8165039d531d"
+      },
+      "mig": {
+        "ref": "HEAD",
+        "commit": "94bba7d9eeb91db8cf709486c75e8165039d531d"
+      }
+    }
+  }
+}
